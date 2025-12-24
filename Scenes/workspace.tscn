@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://pkbo5r2jnoia"]
+
+[ext_resource type="PackedScene" uid="uid://ck4e50t78bgbo" path="res://Nodes/Camera/VoxwalkCamera.tscn" id="1_3ky0i"]
+[ext_resource type="PackedScene" uid="uid://btudemxx2jql7" path="res://Nodes/3D Axes/3D Axes.tscn" id="1_jvwm3"]
+[ext_resource type="PackedScene" uid="uid://cca0tk4shqm1a" path="res://Nodes/Voxel/Voxel.tscn" id="3_5m7mu"]
+
+[node name="Workspace" type="Node3D"]
+
+[node name="VoxwalkCamera" parent="." instance=ExtResource("1_3ky0i")]
+transform = Transform3D(0.70710677, -0.35355338, 0.6123724, 0, 0.8660254, 0.5, -0.70710677, -0.35355338, 0.6123724, 2.5, 2, 1.5)
+current = true
+size = 10.0
+near = 1.0
+
+[node name="Moveables" type="Node3D" parent="."]
+
+[node name="3dAxes" parent="Moveables" instance=ExtResource("1_jvwm3")]
+
+[node name="Voxels" type="Node3D" parent="Moveables"]
+
+[node name="Voxel" parent="Moveables/Voxels" instance=ExtResource("3_5m7mu")]

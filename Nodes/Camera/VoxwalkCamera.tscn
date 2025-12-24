@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://ck4e50t78bgbo"]
+
+[ext_resource type="Script" uid="uid://burg8wl7xcb00" path="res://Nodes/Camera/voxwalk_camera.gd" id="1_bwchp"]
+
+[node name="VoxwalkCamera" type="Camera3D"]
+projection = 1
+script = ExtResource("1_bwchp")

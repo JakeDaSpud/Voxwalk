@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cca0tk4shqm1a"]
+
+[ext_resource type="Script" uid="uid://if1tn6dpp0lh" path="res://Nodes/Voxel/voxel.gd" id="1_y2svd"]
+
+[node name="Voxel" type="CSGBox3D"]
+gi_mode = 0
+calculate_tangents = false
+script = ExtResource("1_y2svd")
